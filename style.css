@@ -1,0 +1,110 @@
+/* selector = h1 */
+.h1 {
+  color: green;
+  font-size: 32p;
+  text-align: center;
+}
+
+/* selector = class .highlight */
+.highlight {
+  background-color: green;
+  font-weight: bold;
+  text-align: center;
+}
+
+#try {
+  margin-top: 10%;
+}
+
+/* selector = id #special */
+#special {
+  color: green;
+  text-decoration: underline;
+  text-align: center;
+}
+
+.btn {
+  background-color: #034f84;
+  color: white;
+  padding: 20px;
+  border: 80px;
+  border-radius: 100px;
+  cursor: pointer;
+  font-size: 15px;
+  position: relative;
+}
+
+.btn:hover {
+  background-color: rgb(184, 184, 184);
+}
+
+.flex-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  margin: 20px;
+}
+
+.box {
+  background: #034f84;
+  padding: 30px;
+  text-align: center;
+  flex: 1;
+  margin: 5px;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "sidebar content"
+    "footer footer";
+  grid-template-columns: 200px 1fr;
+  grid-template-rows: 80px 300px 60px;
+  gap: 10px;
+  margin: 20px;
+}
+
+.header {
+  grid-area: header;
+  background: lightcoral;
+  text-align: center;
+  padding: 20px;
+}
+
+.sidebar {
+  grid-area: sidebar;
+  background: lightgreen;
+  padding: 20px;
+}
+
+.content {
+  grid-area: content;
+  background: lightyellow;
+  padding: 20px;
+}
+
+.footer {
+  grid-area: footer;
+  background: lightgray;
+  text-align: center;
+  padding: 20px;
+}
+
+.fixed-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #034f84;
+  color: white;
+  padding: 15px 20px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.fixed-btn:hover {
+  background-color: rgb(184, 184, 184);
+}

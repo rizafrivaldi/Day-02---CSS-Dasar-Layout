@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Day 02 - CSS Dasar & Layout</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Latihan CSS Dasar:
+Ubah warna background halaman menjadi abu-abu muda.
+Atur semua teks paragraf menjadi rata tengah dan berwarna hijau.
+Buat tombol (button) dengan warna biru, teks putih, dan border radius melengkung. -->
+  </head>
+  <body style="background-color: rgb(221, 221, 221)">
+    <h1 class="h1">Hello CSS</h1>
+    <p class="highlight">Lagi Belajar CSS Dasar & Layout nih</p>
+    <p style="margin-bottom: 2%" id="special">rizafrivaldi@gmail.com</p>
+    <div style="text-align: center">
+      <button class="btn">Click This!</button>
+    </div>
+
+    <!-- Latihan CSS Layout:
+Buat 3 kotak sejajar horizontal menggunakan Flexbox.
+Buat layout header, sidebar, content, footer dengan CSS Grid.
+Buat tombol yang selalu tampil di kanan bawah layar (position: fixed). -->
+
+    <h2 style="text-align: center">Flexbox: 3 Kotak Sejajar</h2>
+    <div class="flex-container">
+      <div class="box">One</div>
+      <div class="box">Two</div>
+      <div class="box">Three</div>
+    </div>
+
+    <h2 style="text-align: center">Grid Layout: Website Sederhana</h2>
+    <div class="grid-container">
+      <header class="header">Header</header>
+      <aside class="sidebar">Sidebar</aside>
+      <main class="content">Content</main>
+      <footer class="footer">Footer</footer>
+    </div>
+
+    <div>
+      <button class="fixed-btn">Contact Us</button>
+    </div>
+  </body>
+</html>
